@@ -75,7 +75,7 @@ The Watson endpoints in `worker.py` point to Skills Network lab servers, and the
 
 ## Screenshot
 
-![Working App](working_app.png)
+![Working App](images/working_app.png)
 
 ## Acknowledgements
 
